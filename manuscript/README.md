@@ -54,5 +54,7 @@ This modular manuscript is the main technical record. It is not a completed theo
 | [47](47-higher-ramified-qwitt.md) | Actual higher ramified q-Witt graph orders and periodic Tor |
 | [48](48-relative-hyperelliptic-charts.md) | Symbolic relative hyperelliptic cohomology and unit-pivot cubic equations |
 | [49](49-twist-averaged-spectral-cancellation.md) | Exact twist-averaged prime cancellation and growing-window positivity |
+| [50](50-cm-kronecker-li-benchmark.md) | CM benchmark: Kronecker limit, Li coefficients and failure of single-point positivity |
+| [51](51-unit-shift-rigidity.md) | Addendum to CD1–2: rigidity of scalar Leibniz defects from unit-shift relations alone (conditional on classical theorems) |
 
 For a shorter explanation read the [guide](../GUIDE.md). For deductions of assumed arithmetic targets read [consequences](../consequences/README.md). Stable identifiers (F0.3, L1, etc.) facilitate review and should not be recycled.

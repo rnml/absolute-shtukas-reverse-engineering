@@ -155,3 +155,12 @@ References are not a priority certification. A citation may identify a **direct 
 - M. Franciosi and E. Tenni, *The canonical ring of a 3-connected curve*, Rend. Lincei Mat. Appl. 25 (2014), 37–51, DOI [10.4171/RLM/667](https://doi.org/10.4171/RLM/667), [published PDF](https://pagine.dm.unipi.it/franciosi/lavori/franciosi-tenni2.pdf), Theorem 4.2, p.49 (checked directly). Its subcurve degree criterion gives normal generation of stable log-tricanonical embeddings. Chapter 40 verifies its hypotheses and derives degree-three regularity using ordinary projective cohomology. Standard input to Chapter 41: the periodic resolution of a quotient by one factor of a product of two nonzero polynomials; the explicit kernels and wild action are calculated there.
 
 - F. Wagner, *q-Witt vectors and q-Hodge complexes*, [arXiv:2410.23078](https://arxiv.org/abs/2410.23078), October 8, 2025 version, §2.13–2.15 (p.13), Lemma 2.23 and Corollary 2.24 (pp.20–21), §2.35–2.37. The exact sequences and compatible ghost operations are established results; Chapter 47 derives their graph, index and Tor consequences. Remark 2.14 distinguishes Frobenius transitions from ordinary Witt restriction. The triangle layer-cake argument in Chapter 46 uses only the product formula and elementary metric inequalities in addition to the stated conditional abc input.
+
+## CM benchmark and additive-function rigidity (Chapters 50–51)
+
+Not audited: cited from memory for attribution; see the status lines of the two chapters.
+
+- S. Chowla, A. Selberg, *On Epstein's zeta-function*, J. reine angew. Math. 227 (1967), 86–110.
+- X.-J. Li, *The positivity of a sequence of numbers and the Riemann hypothesis*, J. Number Theory 65 (1997), 325–333; E. Bombieri, J. C. Lagarias, *Complements to Li's criterion for the Riemann hypothesis*, J. Number Theory 77 (1999), 274–287.
+- P. Erdős, *On the distribution function of additive functions*, Ann. of Math. 47 (1946), 1–20.
+- E. Wirsing, *A characterization of $\log n$ as an additive arithmetic function*, Symposia Mathematica IV, Academic Press 1970, 45–57.

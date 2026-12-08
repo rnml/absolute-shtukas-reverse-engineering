@@ -87,6 +87,10 @@ Vocabulary:
 | SE1–4 | Exact gamma increment energy and sharp individual compressed shift norm; window lower certificate | Proved here; exact character-43 test executed | Ch. 39; unrestricted sign open |
 | SC1–4 | Rational lower/upper window certificates and conditional strictness on each window | Implemented and tested; strictness conditional on global positivity | Ch. 33; no unrestricted sign proof |
 | F0.8 | Global geometric L-function trace formula and unrestricted positivity | Open; bounded-window certificates implemented, conditional strictness and exact shift-energy bounds proved | Chs. 4, 12, 17, 22, 28, 33, 39 |
+| CM1–2 | Genus-one height at CM points equals first Li coefficient of the CM field up to a universal constant; orbit sum of Eisenstein series is the completed Dedekind zeta | Known (classical; sources not audited); restated | Ch. 50; three numerical routes agree for 15 discriminants |
+| CM3 | Second Li functional of a single point is $-(\pi y/3)^2+\tfrac{4\pi}{3}y\log y+O(y)$; pointwise spectral positivity on the modular curve is false | Proved here from the Fourier expansion and Hadamard factorization; independent review pending | Ch. 50 |
+| CM4 | Principal class alone has negative second coefficient for D = 239, 311, 479; full orbit positive | Experimental | Ch. 50; `check_cm_li.py` |
+| LR1–2 | Unit-shift defect $o(n)$ or $o(n\log n)$ of a real Leibniz map forces $k\,n\log n$; sharpens CD2 on one relation family | Conditional on theorems of Erdős and Wirsing as stated in Ch. 51 (sources not audited); reduction proved here | Ch. 51; obstruction only |
 | D1 | Vojta-to-abc deduction | Conditional | Consequences/height-deductions |
 | D2 | Explicit S-unit estimate | Conditional | Consequences/height-deductions |
 | D5 | ERH + Artin implications | Conditional on inputs | Consequences/analytic |
