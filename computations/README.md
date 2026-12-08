@@ -170,3 +170,7 @@ degree 3: 120 monomials, 26 unit-pivot sections, 94 symbolic kernel relations ve
 ```
 
 This verifies relative multiplication identities rather than sampled ranks. `python3 computations/check_twist_average.py` uses standard-library rational arithmetic and printed `Exact averaged window lower bound > 5: 3569075616017/687205253120`. It certifies the average form at length 15 for characters modulo 65537, not any individual form. The analytic proofs are in Chapters 48–49.
+
+## CM benchmark and Li coefficients
+
+`python3 computations/check_cm_li.py` (requires mpmath; executed with mpmath 1.3.0, Python 3.13, about 25 seconds) checks Chapter 50 numerically at 30 digits. It ends with `All checks passed.` The three evaluations of the first Li coefficient agree to `7.37e-11` on 15 discriminants; the single-point second coefficient changes sign at `y = 7.57744`. This is floating-point evidence, not a certificate.
